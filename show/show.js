@@ -230,7 +230,7 @@ function book() {
 // ---------- the show
 async function perform(D) {
   const flat = !R, go = (n, ...a) => flat ? Promise.resolve() : A[n].go(...a);
-  if (!flat) hoist(HANG, 2.6, 3); await new Promise(done => buttons([["Let them in", "go", () => { buttons([]); done(); }], ...(NIGHTS.length > 1 ? [["Former nights", "", book]] : [])])); startAudio(); getVoices(); $("next").hidden = false; music("theatre");
+  if (!flat) hoist(HANG, 2.6, 3); await new Promise(done => buttons([["Let them in", "go", () => { buttons([]); document.body.classList.add("talk"); done(); }], ...(NIGHTS.length > 1 ? [["Former nights", "", book]] : [])])); startAudio(); getVoices(); $("next").hidden = false; music("theatre");
   dbg.scene = "knock"; if (ac) for (const t of [0, .28, .56]) thud(ac.currentTime + t);
   if (!flat) { hoist(ALOFT, 1.9, 3).then(() => { P.title.visible = false; }); shot(0, 1.55, 3.4, 3.3); setMood("warm"); } await wait(.9); await say(D.knock); clearCap();
   dbg.scene = "past"; music("past"); if (!flat) { curtains(true, 2.2); stagehand("cane", -1, [P.rack, A.elf.root], { x: -2.75, z: .55 }, 1.5); P.tv.visible = true; P.tv.position.x = 6.5; setMood("past"); shot(.1, 2.0, 4.6, 4.9, 2); await wait(.8, false); A.past.at(5, .2); await A.past.go(-.75, .25, 2.4, "hop"); stagehand("hand", 1, P.tv, { x: 1.45 }, 1.4); }
@@ -262,7 +262,7 @@ async function perform(D) {
   if (pickd === "finish") { if (!flat) { await takeAway(); up = putBack().then(() => { A.past.at(-5, -.5); return go("past", -.75, .1, 1.8, "hop", "hop"); }); } await panel("Three steps and it's done", el("ol", "", D.steps.map(s => el("li", "", [el("b", s.do), s.why])))); }
   else if (pickd === "archive") { await panel("Let it rest", el("p", `${D.repo} goes on the shelf, next to the good intentions. Nobody has to feel bad about it any more.`), el("p", "On stage only. The elf can read GitHub, but he can't change anything there.")); if (!flat) up = takeAway().then(putBack); }
   else { store.add(D.repo); if (!flat) { snow.visible = !calm; A.elf.root.position.y = .84; A.elf.play("jump", .1); await slide(P.stone, { y: .85 }, .45); await slide(P.stone, { y: .09 }, .16); if (ac) thud(ac.currentTime, 48, .9, .7); shot(tall ? 0 : -.35, 1.6, tall ? 3.5 : 2.9, 2.7, .5, .2); await wait(1.6); A.elf.root.position.y = .825; shot(0, 1.85, 3.7, 4.2, 1.2, .15); } }
-  await say(D.end); await up; if (!flat) { A.elf.play("sit_write"); snow.visible = false; glow(0, .8); stagehand("hand", 1, [P.rack, A.elf.root], { x: 0, z: 1.75 }, 1.2); slide(A.past.root, { z: -.6 }, 1); shot(0, 2.35, 7, 6, 2); setMood("front", 2); await curtains(false, 2); await hoist(HANG, 2.6, 3); } music(null, 3); $("next").hidden = true; dbg.scene = "done"; dbg.done = true;
+  await say(D.end); await up; if (!flat) { A.elf.play("sit_write"); snow.visible = false; glow(0, .8); stagehand("hand", 1, [P.rack, A.elf.root], { x: 0, z: 1.75 }, 1.2); slide(A.past.root, { z: -.6 }, 1); shot(0, 2.35, 7, 6, 2); setMood("front", 2); await curtains(false, 2); await hoist(HANG, 2.6, 3); } music(null, 3); $("next").hidden = true; dbg.scene = "done"; dbg.done = true; document.body.classList.remove("talk");
   buttons([["Play it again", "go", () => location.reload()], ...(NIGHTS.length > 1 ? [["Former nights", "", book]] : [])]);
 }
 

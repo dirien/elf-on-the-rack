@@ -50,4 +50,4 @@ You need a Fly.io account, those three connectors, and a guilty conscience. **[H
 
 ---
 
-Made for [Hack-mas 2026](https://fly.io/hackmas/). Puppets, stage and props are modelled in Blender, by code. The music is "God Rest Ye Merry, Gentlemen", arranged by code too. The story is Dickens' fault.
+Made by Engin Diri ([X](https://x.com/_ediri), [LinkedIn](https://www.linkedin.com/in/engin-diri/)) for [Hack-mas 2026](https://fly.io/hackmas/). Puppets, stage and props are modelled in Blender, by code. The music is "God Rest Ye Merry, Gentlemen", arranged by code too. The story is Dickens' fault.

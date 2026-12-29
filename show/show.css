@@ -23,6 +23,9 @@ button:hover{filter:brightness(1.12)}button:active{transform:translateY(2px) sca
 #acts button{font-size:19px;min-height:56px;padding:17px 28px 13px}
 .go{background:var(--red)!important}.finish{background:var(--green)!important}.bury{background:var(--indigo)!important}
 #note{margin:0;font-size:13px;color:#b9c6cf}
+#by div{position:absolute;bottom:14px;left:20px;display:flex;align-items:center;gap:8px;font-size:15px;color:#d8e0e6}#by div+div{left:auto;right:20px}
+#by a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 11px;border-radius:14px 16px 13px 17px;background:#26384a;color:var(--cream);text-decoration:none;font-weight:700;box-shadow:inset 0 2px 2px #ffffff30,inset 0 -4px 5px #0005}#by a:hover{filter:brightness(1.25)}#by a span,#by>div>span{padding-top:3px}#by svg{width:19px;height:19px;fill:currentColor;flex:none}
+@media(max-width:1239px){#by{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#by div,#by div+div{position:static}.talk #by{display:none}}
 [hidden]{display:none!important}
 dialog{width:min(640px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;border:0;border-radius:26px 30px 25px 31px;padding:26px;background:var(--cream);color:#33231a;box-shadow:inset 0 -8px 12px #a87f4a55,0 20px 60px #000b}
 dialog::backdrop{background:#060b10b8}
