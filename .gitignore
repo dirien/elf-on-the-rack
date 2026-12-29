@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+*.log
+venv/
+wheels/
+agent/state.json
+show/nights/

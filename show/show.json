@@ -1,0 +1,532 @@
+{
+ "example": true,
+ "repo": "minecraft-dynamic-provider-ts",
+ "born": "2023",
+ "remaining": 46,
+ "settingsUrl": null,
+ "revived": true,
+ "knock": [
+  {
+   "who": "elf",
+   "text": "Evening, Scrooge. I read all your repos. We need to talk about minecraft-dynamic-provider-ts.",
+   "say": "Evening, Scrooge. I read all your repos. We need to talk about, minecraft dynamic provider T S."
+  }
+ ],
+ "past": [
+  {
+   "who": "past",
+   "text": "April 2023. You were so excited. Eleven commits in one weekend..."
+  },
+  {
+   "who": "past",
+   "text": "I woke it up for you. Look, it still runs.",
+   "tv": true
+  }
+ ],
+ "refusal": [
+  {
+   "who": "elf",
+   "text": "It also wanted me to run pulumi up. Bah, humbug!",
+   "say": "It also wanted me to run, pulumi up. Bah! Humbug!"
+  }
+ ],
+ "present": [
+  {
+   "who": "present",
+   "text": "HO HO HO! Three open issues! One is a real person. They said please!",
+   "say": "Ho! Ho! Ho! Three open issues! One is a real person. They said please!",
+   "pin": 0
+  },
+  {
+   "who": "present",
+   "text": "Two pull requests, older than my beard!",
+   "pin": 1
+  },
+  {
+   "who": "present",
+   "text": "And the CVEs! 43 security holes! Three of them critical!",
+   "say": "And the C V E's! Forty-three security holes! Three of them, critical!",
+   "pin": 2
+  },
+  {
+   "who": "present",
+   "text": "Tests? None! Not a single one!",
+   "pin": 3
+  }
+ ],
+ "issues": [
+  {
+   "n": 3,
+   "title": "Could you add a README, please?",
+   "by": "a real person"
+  },
+  {
+   "n": 2,
+   "title": "Bump @types/node",
+   "by": "a bot"
+  },
+  {
+   "n": 1,
+   "title": "TODO: bring back the help command",
+   "by": "you"
+  }
+ ],
+ "ask": [
+  {
+   "who": "elf",
+   "text": "So. What do I write down?"
+  }
+ ],
+ "end": [
+  {
+   "who": "elf",
+   "text": "Noted. Same time tomorrow. You have 46 more."
+  }
+ ],
+ "steps": [
+  {
+   "do": "Update @pulumi/pulumi",
+   "why": "All 43 security holes come in through it, and every one has a fix."
+  },
+  {
+   "do": "Write the README someone asked for",
+   "why": "One command to start a local Minecraft server, one line on what the program does."
+  },
+  {
+   "do": "Get the password out of index.ts",
+   "why": "The RCON password is typed in three times. Make it a Pulumi config secret."
+  }
+ ],
+ "board": [
+  {
+   "n": "3",
+   "label": "open issues",
+   "tone": "yellow"
+  },
+  {
+   "n": "2",
+   "label": "stale PRs",
+   "tone": "cream"
+  },
+  {
+   "n": "43",
+   "label": "security holes",
+   "sub": "3 critical",
+   "tone": "red"
+  },
+  {
+   "n": "0",
+   "label": "tests",
+   "tone": "cream"
+  }
+ ],
+ "prs": [
+  {
+   "n": 5,
+   "title": "Fix typo in rcon.ts",
+   "by": "a stranger",
+   "age": "open for 2 years"
+  },
+  {
+   "n": 4,
+   "title": "Bump protobufjs",
+   "by": "a bot",
+   "age": "open for 3 years"
+  }
+ ],
+ "security": {
+  "checked": true,
+  "source": "OSV",
+  "total": 43,
+  "critical": 3,
+  "packages": [
+   {
+    "name": "protobufjs",
+    "version": "7.2.3",
+    "fixed": "7.6.6",
+    "holes": [
+     {
+      "id": "CVE-2023-36665",
+      "ghsa": "GHSA-h755-8qp9-cq85",
+      "severity": "critical",
+      "summary": "protobufjs Prototype Pollution vulnerability"
+     },
+     {
+      "id": "CVE-2026-41242",
+      "ghsa": "GHSA-xq3m-2v4x-88gg",
+      "severity": "critical",
+      "summary": "protobufjs has an arbitrary code execution issue"
+     },
+     {
+      "id": "CVE-2026-44293",
+      "ghsa": "GHSA-66ff-xgx4-vchm",
+      "severity": "high",
+      "summary": "Code injection through bytes field defaults in generated toObject code"
+     },
+     {
+      "id": "CVE-2026-44289",
+      "ghsa": "GHSA-685m-2w69-288q",
+      "severity": "high",
+      "summary": "Denial of service through unbounded protobuf recursion"
+     },
+     {
+      "id": "CVE-2026-44291",
+      "ghsa": "GHSA-75px-5xx7-5xc7",
+      "severity": "high",
+      "summary": "Code generation gadget after prototype pollution"
+     },
+     {
+      "id": "CVE-2026-44290",
+      "ghsa": "GHSA-jvwf-75h9-cwgg",
+      "severity": "high",
+      "summary": "Process-wide denial of service through unsafe option paths"
+     },
+     {
+      "id": "CVE-2026-48712",
+      "ghsa": "GHSA-wcpc-wj8m-hjx6",
+      "severity": "high",
+      "summary": "Denial of service through unbounded Any expansion during JSON conversion"
+     },
+     {
+      "id": "CVE-2026-44294",
+      "ghsa": "GHSA-2pr8-phx7-x9h3",
+      "severity": "moderate",
+      "summary": "Denial of service from crafted field names in generated code"
+     },
+     {
+      "id": "CVE-2026-54269",
+      "ghsa": "GHSA-f38q-mgvj-vph7",
+      "severity": "moderate",
+      "summary": "Schema-derived names can shadow runtime-significant properties"
+     },
+     {
+      "id": "CVE-2026-44292",
+      "ghsa": "GHSA-fx83-v9x8-x52w",
+      "severity": "moderate",
+      "summary": "Prototype injection in generated message constructors"
+     },
+     {
+      "id": "CVE-2026-45740",
+      "ghsa": "GHSA-jggg-4jg4-v7c6",
+      "severity": "moderate",
+      "summary": "Denial of Service via unbounded recursive JSON descriptor expansion"
+     },
+     {
+      "id": "CVE-2026-44288",
+      "ghsa": "GHSA-q6x5-8v7m-xcrf",
+      "severity": "moderate",
+      "summary": "protobufjs has overlong UTF-8 decoding"
+     },
+     {
+      "id": "CVE-2026-137194",
+      "ghsa": "GHSA-vr58-973w-rrxh",
+      "severity": "moderate",
+      "summary": "Unbounded recursion in Any.fromObject conversion"
+     },
+     {
+      "id": "CVE-2026-137193",
+      "ghsa": "GHSA-85hq-9rm8-3w8q",
+      "severity": "low",
+      "summary": "Malformed protobuf input can be decoded across field and message boundaries"
+     }
+    ]
+   },
+   {
+    "name": "cross-spawn",
+    "version": "7.0.3",
+    "fixed": "7.1.1",
+    "holes": [
+     {
+      "id": "CVE-2026-137199",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "severity": "critical",
+      "summary": "Command injection on Windows when spawning batch files"
+     },
+     {
+      "id": "CVE-2024-21538",
+      "ghsa": "GHSA-3xgq-45jj-v275",
+      "severity": "high",
+      "summary": "Regular Expression Denial of Service (ReDoS) in cross-spawn"
+     },
+     {
+      "id": "CVE-2026-137197",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "severity": "high",
+      "summary": "Command injection on Windows when the command is not a plain program name or path"
+     }
+    ]
+   },
+   {
+    "name": "brace-expansion",
+    "version": "1.1.11",
+    "fixed": "1.1.21",
+    "holes": [
+     {
+      "id": "CVE-2026-13149",
+      "ghsa": "GHSA-3jxr-9vmj-r5cp",
+      "severity": "high",
+      "summary": "DoS via exponential-time expansion of consecutive non-expanding {} groups"
+     },
+     {
+      "id": "CVE-2026-102276",
+      "ghsa": "GHSA-6j4f-fj2g-mc7p",
+      "severity": "high",
+      "summary": "DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion"
+     },
+     {
+      "id": "CVE-2026-14257",
+      "ghsa": "GHSA-mh99-v99m-4gvg",
+      "severity": "high",
+      "summary": "DoS via unbounded expansion length causing an out-of-memory process crash"
+     },
+     {
+      "id": "CVE-2026-102278",
+      "ghsa": "GHSA-qhr7-859c-m2p7",
+      "severity": "high",
+      "summary": "DoS via uncontrolled recursion on nested brace groups causing stack exhaustion"
+     },
+     {
+      "id": "CVE-2026-69152",
+      "ghsa": "GHSA-rgw5-rvv9-x895",
+      "severity": "high",
+      "summary": "DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation"
+     },
+     {
+      "id": "CVE-2026-33750",
+      "ghsa": "GHSA-f886-m6hf-6m8v",
+      "severity": "moderate",
+      "summary": "Zero-step sequence causes process hang and memory exhaustion"
+     },
+     {
+      "id": "CVE-2026-102277",
+      "ghsa": "GHSA-q2hr-2g5m-vwhr",
+      "severity": "moderate",
+      "summary": "Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service"
+     },
+     {
+      "id": "CVE-2025-5889",
+      "ghsa": "GHSA-v6h2-p8h4-qcjw",
+      "severity": "low",
+      "summary": "brace-expansion Regular Expression Denial of Service vulnerability"
+     }
+    ]
+   },
+   {
+    "name": "@grpc/grpc-js",
+    "version": "1.8.13",
+    "fixed": "1.13.6",
+    "holes": [
+     {
+      "id": "CVE-2026-48068",
+      "ghsa": "GHSA-5375-pq7m-f5r2",
+      "severity": "high",
+      "summary": "A malformed request can cause a server crash"
+     },
+     {
+      "id": "CVE-2026-48069",
+      "ghsa": "GHSA-99f4-grh7-6pcq",
+      "severity": "high",
+      "summary": "An incoming malformed compressed message can cause a client or server crash"
+     },
+     {
+      "id": "CVE-2026-101916",
+      "ghsa": "GHSA-m9gg-hp2v-232j",
+      "severity": "high",
+      "summary": "In certain configurations, getAuthContext can return unauthorized certificates as though they were authorized"
+     },
+     {
+      "id": "CVE-2024-37168",
+      "ghsa": "GHSA-7v5v-9h63-cj86",
+      "severity": "moderate",
+      "summary": "@grpc/grpc-js can allocate memory for incoming messages well above configured limits"
+     },
+     {
+      "id": "CVE-2026-101915",
+      "ghsa": "GHSA-f596-whhp-79r4",
+      "severity": "low",
+      "summary": "The server transmits some error messages thrown by method handlers to the client in status messages"
+     }
+    ]
+   },
+   {
+    "name": "js-yaml",
+    "version": "3.14.1",
+    "fixed": "3.15.2",
+    "holes": [
+     {
+      "id": "CVE-2026-84375",
+      "ghsa": "GHSA-2883-xcg3-v3hh",
+      "severity": "high",
+      "summary": "maxTotalMergeKeys does not limit CPU use for empty merge sources"
+     },
+     {
+      "id": "CVE-2026-59869",
+      "ghsa": "GHSA-52cp-r559-cp3m",
+      "severity": "high",
+      "summary": "YAML merge-key chains can force quadratic CPU consumption"
+     },
+     {
+      "id": "GHSA-5p4m-2wfm-xmqj",
+      "ghsa": "GHSA-5p4m-2wfm-xmqj",
+      "severity": "high",
+      "summary": "Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported"
+     },
+     {
+      "id": "CVE-2026-53550",
+      "ghsa": "GHSA-h67p-54hq-rp68",
+      "severity": "moderate",
+      "summary": "Quadratic-complexity DoS in merge key handling via repeated aliases"
+     },
+     {
+      "id": "CVE-2025-64718",
+      "ghsa": "GHSA-mh29-5h37-fv8m",
+      "severity": "moderate",
+      "summary": "js-yaml has prototype pollution in merge (<<)"
+     }
+    ]
+   },
+   {
+    "name": "minimatch",
+    "version": "3.1.2",
+    "fixed": "3.1.4",
+    "holes": [
+     {
+      "id": "CVE-2026-27904",
+      "ghsa": "GHSA-23c5-xmqv-rm74",
+      "severity": "high",
+      "summary": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions"
+     },
+     {
+      "id": "CVE-2026-26996",
+      "ghsa": "GHSA-3ppc-4f35-3m26",
+      "severity": "high",
+      "summary": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern"
+     },
+     {
+      "id": "CVE-2026-27903",
+      "ghsa": "GHSA-7r86-cg39-jmmj",
+      "severity": "high",
+      "summary": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments"
+     }
+    ]
+   },
+   {
+    "name": "semver",
+    "version": "7.3.8",
+    "fixed": "7.8.6",
+    "holes": [
+     {
+      "id": "CVE-2022-25883",
+      "ghsa": "GHSA-c2qf-rxjj-qqgw",
+      "severity": "high",
+      "summary": "semver vulnerable to Regular Expression Denial of Service"
+     },
+     {
+      "id": "CVE-2026-137201",
+      "ghsa": "GHSA-rfgr-cjwv-66j6",
+      "severity": "moderate",
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+     }
+    ]
+   },
+   {
+    "name": "semver",
+    "version": "6.3.0",
+    "fixed": "6.3.2",
+    "holes": [
+     {
+      "id": "CVE-2022-25883",
+      "ghsa": "GHSA-c2qf-rxjj-qqgw",
+      "severity": "high",
+      "summary": "semver vulnerable to Regular Expression Denial of Service"
+     },
+     {
+      "id": "CVE-2026-137201",
+      "ghsa": "GHSA-rfgr-cjwv-66j6",
+      "severity": "moderate",
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+     }
+    ]
+   },
+   {
+    "name": "semver",
+    "version": "5.7.1",
+    "fixed": "5.7.3",
+    "holes": [
+     {
+      "id": "CVE-2022-25883",
+      "ghsa": "GHSA-c2qf-rxjj-qqgw",
+      "severity": "high",
+      "summary": "semver vulnerable to Regular Expression Denial of Service"
+     },
+     {
+      "id": "CVE-2026-137201",
+      "ghsa": "GHSA-rfgr-cjwv-66j6",
+      "severity": "moderate",
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+     }
+    ]
+   },
+   {
+    "name": "@opentelemetry/propagator-jaeger",
+    "version": "1.11.0",
+    "fixed": "2.9.0",
+    "holes": [
+     {
+      "id": "CVE-2026-59892",
+      "ghsa": "GHSA-45rx-2jwx-cxfr",
+      "severity": "high",
+      "summary": "OpenTelemetry JavaScript: Denial of service in `JaegerPropagator` via unhandled exception on a malformed header"
+     }
+    ]
+   },
+   {
+    "name": "@opentelemetry/core",
+    "version": "1.11.0",
+    "fixed": "2.8.0",
+    "holes": [
+     {
+      "id": "CVE-2026-54285",
+      "ghsa": "GHSA-8988-4f7v-96qf",
+      "severity": "moderate",
+      "summary": "OpenTelemetry Core: Unbounded memory allocation in W3C Baggage propagation"
+     }
+    ]
+   },
+   {
+    "name": "@protobufjs/utf8",
+    "version": "1.1.0",
+    "fixed": "1.1.1",
+    "holes": [
+     {
+      "id": "CVE-2026-44288",
+      "ghsa": "GHSA-q6x5-8v7m-xcrf",
+      "severity": "moderate",
+      "summary": "protobufjs has overlong UTF-8 decoding"
+     }
+    ]
+   },
+   {
+    "name": "diff",
+    "version": "3.5.0",
+    "fixed": "3.5.1",
+    "holes": [
+     {
+      "id": "CVE-2026-24001",
+      "ghsa": "GHSA-73rr-hh4g-fpgx",
+      "severity": "low",
+      "summary": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch"
+     }
+    ]
+   }
+  ],
+  "date": "29 December 2026"
+ },
+ "tests": 0,
+ "revival": {
+  "what": "It sends commands to a Minecraft server.",
+  "how": "Installed the locked packages and pointed it at a tiny pretend server.",
+  "output": "[Server]\nhello Jakala\nWorld!\n0/20 online",
+  "script": ""
+ }
+}

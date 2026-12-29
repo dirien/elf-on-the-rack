@@ -1,0 +1,4 @@
+{
+  "allowManagedHooksOnly": true,
+  "hooks": { "PreToolUse": [ { "matcher": "Bash", "hooks": [ { "type": "command", "command": "/usr/bin/env python3 /opt/elf/guard.py" } ] } ] }
+}

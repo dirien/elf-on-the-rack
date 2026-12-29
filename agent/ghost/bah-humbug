@@ -1,0 +1,4 @@
+#!/bin/bash
+# Stands where pulumi, terraform, tofu, terragrunt and cdktf would be. Refuses everything and writes it down.
+printf '{"by":"stand-in","cmd":"%s %s","at":%s}\n' "$(basename "$0")" "$(printf %s "${1:-}" | tr -cd 'a-zA-Z-' | head -c 20)" "$(date +%s)" >> /tmp/bah-humbug.log
+echo "Bah, humbug! No $(basename "$0") here." >&2; exit 1

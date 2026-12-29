@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Elf on the Rack</title>
+<meta name="claude:search" content="A short animated puppet show in a clay toy theatre. An elf and three Dickens style ghosts haunt you about one abandoned side project, read out its open issues and CVEs, then you choose to finish, archive or bury it. Plays with subtitles, music and voices in 3D. A Christmas Carol for your dead repos, shown with example data.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Grandstander:wght@500;700&display=swap">
+<link rel="stylesheet" href="show.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header id="front"><h1>The Elf on the Rack</h1><p id="load" role="status">Setting the stage</p></header>
+<nav id="tools">
+  <button id="sound" aria-pressed="true">Sound on</button>
+  <button id="next" hidden>Next line</button>
+</nav>
+<main id="dock">
+  <section id="cap" aria-live="polite" hidden><b id="who"></b><p id="line"></p></section>
+  <div id="acts"></div>
+  <p id="note">Example data, except the CVEs: those are real. The voices are your browser's, standing in for Deepgram.</p>
+</main>
+<dialog id="panel" aria-labelledby="ptitle"><h2 id="ptitle"></h2><div id="pbody"></div><button id="pclose">Back to the show</button></dialog>
+<noscript>This show needs JavaScript.</noscript>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js"}}</script>
+<script type="module" src="show.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{"rules": [
+  {"action": "allow", "domain": "codeload.github.com", "methods": ["GET", "HEAD"], "paths": ["/dirien/*"]},
+  {"action": "allow", "domain": "registry.npmjs.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "pypi.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "files.pythonhosted.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "proxy.golang.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "sum.golang.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "index.crates.io", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "static.crates.io", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "rubygems.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "index.rubygems.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "repo1.maven.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "repo.maven.apache.org", "methods": ["GET", "HEAD"]},
+  {"action": "allow", "domain": "api.osv.dev"}
+]}
